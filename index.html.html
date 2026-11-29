@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>for my fav person ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--pink:#f2b8ca;--rose:#d88da6;--deep:#985b72;--ink:#765565;--pale:#fff0f5;--white:#fffafb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff9fb,#fdebf2 55%,#fff5f7);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#e9a8bd55 1px,transparent 1px);background-size:24px 24px;opacity:.4}
+button{font-family:inherit}
+.wrap{width:min(960px,92%);margin:auto;padding:25px 0 55px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#b47b8d}
+.logo{font:italic 19px 'Playfair Display',serif;letter-spacing:0;text-transform:none;color:var(--deep)}
+.hero{text-align:center;padding:75px 12px 55px;position:relative}
+.eyebrow{display:inline-block;padding:9px 17px;border:1px solid #efc7d3;border-radius:99px;background:#ffffffb8;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#ad7487;animation:fadeUp .8s both}
+h1{font:500 clamp(50px,10vw,92px)/.98 'Playfair Display',serif;color:#985b72;margin:25px 0 18px;letter-spacing:-2px;animation:fadeUp .9s .12s both}
+h1 em{font-weight:500;color:#d58ba4}
+.subtitle{max-width:560px;margin:auto;color:#936f7b;line-height:1.95;font-size:15px;animation:fadeUp .9s .25s both}
+.scribble{font:italic 18px 'Playfair Display',serif;color:#c17f96;margin-top:22px;animation:fadeUp 1s .4s both}
+.bow{position:absolute;font-size:34px;animation:bob 3s ease-in-out infinite;filter:drop-shadow(0 5px 6px #d98ca533)}
+.bow.one{top:52px;left:12%}.bow.two{right:12%;bottom:45px;animation-delay:1s}
+.card{background:#ffffffd9;border:1px solid #f2d5de;border-radius:27px;padding:29px;box-shadow:0 18px 55px #c8879b17;backdrop-filter:blur(9px);margin-top:20px;position:relative;overflow:hidden}
+.card:after{content:"✧";position:absolute;right:19px;top:12px;color:#e9b5c5;font-size:20px;animation:twinkle 2s infinite}
+.section-title{text-align:center;font:500 29px 'Playfair Display',serif;color:#9d6278;margin:0 0 9px}
+.section-sub{text-align:center;font-size:13px;line-height:1.8;color:#a27c88;margin:0 auto 23px;max-width:490px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.mood{border:1px solid #f1d5de;background:#fff8fa;border-radius:19px;padding:19px 12px;text-align:center;color:#875d6c;cursor:pointer;transition:.25s;font:600 13px 'DM Sans',sans-serif}
+.mood:hover,.mood:focus{transform:translateY(-5px) rotate(-1deg);background:#ffedf3;border-color:#e5aabd;box-shadow:0 10px 20px #d88da622;outline:none}
+.mood span{display:block;font-size:28px;margin-bottom:10px;animation:bob 3s infinite}
+.message{display:none;margin-top:20px;padding:22px;border-radius:18px;background:#fff0f4;border:1px dashed #e8b3c4;text-align:center;line-height:1.9;font:italic 18px/1.8 'Playfair Display',serif;color:#8f5d70}
+.message.show{display:block;animation:pop .35s ease}
+.center{text-align:center;margin:22px 0 0}
+.btn{border:0;border-radius:99px;padding:13px 22px;background:#d994aa;color:white;font:700 12px 'DM Sans',sans-serif;letter-spacing:.5px;cursor:pointer;box-shadow:0 8px 20px #d994aa33;transition:.22s}
+.btn:hover{transform:translateY(-3px) scale(1.025);background:#c77d97;box-shadow:0 12px 24px #d994aa44}
+.btn:active{transform:scale(.96)}
+.btn.secondary{background:#fff;color:#a86b80;border:1px solid #e9bfcc;box-shadow:none}
+.btn.small{padding:10px 15px;margin:4px}
+.breath{text-align:center}
+.breath-circle{width:132px;height:132px;border-radius:50%;margin:23px auto;background:radial-gradient(circle,#fff8fa 20%,#f7d5e0 70%);border:1px solid #edc0cf;display:grid;place-items:center;color:#a76d81;font:italic 18px 'Playfair Display',serif;box-shadow:0 0 0 12px #f9e2e966;transition:transform 4s ease-in-out}
+.breath-circle.expand{transform:scale(1.2)}
+#breathText{font-size:13px;color:#9b7481;min-height:20px}
+.story-box{background:linear-gradient(135deg,#fff6f8,#ffedf3);border:1px solid #f1d1dc;border-radius:20px;padding:25px;text-align:center;min-height:205px;display:flex;flex-direction:column;justify-content:center}
+.story-count{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#c18a9c}
+.story-text{font:italic 21px/1.75 'Playfair Display',serif;color:#8e5c70;margin:15px auto;max-width:650px}
+.story-nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.reason-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.reason{border:1px solid #f0d5de;border-radius:16px;background:#fff8fa;padding:15px;color:#8b6573;font-size:13px;line-height:1.65;transition:.2s}
+.reason:hover{transform:translateY(-3px);background:#fff0f5}
+.reason b{display:block;color:#b4778c;margin-bottom:4px;font:italic 17px 'Playfair Display',serif}
+.envelope-wrap{text-align:center;padding:8px}
+.envelope{font-size:74px;cursor:pointer;display:inline-block;filter:drop-shadow(0 8px 10px #d88da633);transition:.3s;animation:bob 3s infinite}
+.envelope:hover{transform:scale(1.13) rotate(-6deg)}
+.note-paper{display:none;background:#fff9f7;border:1px solid #efd1d8;border-radius:18px;padding:23px;margin:15px auto 0;max-width:620px;text-align:left;color:#805d6a;line-height:1.9;white-space:pre-line;animation:pop .4s}
+.note-paper.show{display:block}
+.note-paper h3{text-align:center;font:italic 25px 'Playfair Display',serif;color:#a4677e;margin:0 0 12px}
+.note{margin-top:22px;text-align:center;font-size:13px;line-height:1.9;color:#997986}
+.footer{text-align:center;padding:42px 0 0;color:#b17f90;font:italic 17px 'Playfair Display',serif}
+.floating{position:fixed;bottom:-40px;z-index:10;pointer-events:none;animation:floatUp linear forwards;opacity:.8}
+.sparkle{position:fixed;pointer-events:none;z-index:20;color:#d88da6;animation:spark .7s ease-out forwards}
+.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:#9e637a;color:white;border-radius:99px;padding:12px 20px;font-size:12px;opacity:0;transition:.3s;z-index:30;pointer-events:none;box-shadow:0 8px 25px #9e637a44}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+@keyframes twinkle{0%,100%{opacity:.4;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(25deg)}}
+@keyframes pop{from{opacity:0;transform:scale(.96) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+@keyframes spark{to{transform:translate(var(--dx),var(--dy)) scale(0);opacity:0}}
+@media(max-width:650px){.hero{padding:65px 8px 42px}.grid{grid-template-columns:1fr}.mood{display:flex;align-items:center;gap:13px;text-align:left;padding:14px 17px}.mood span{margin:0}.card{padding:23px 17px}.top{font-size:9px}.bow.one{left:2%}.bow.two{right:3%}.reason-grid{grid-template-columns:1fr}.story-text{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="logo">a little safe place ♡</div><div>made with love <span>✧</span></div></header>
+<main>
+<section class="hero">
+<div class="bow one">🎀</div><div class="bow two">♡</div>
+<div class="eyebrow">✿ a gentle reminder for you ✿</div>
+<h1>for my <em>fav</em><br>person</h1>
+<p class="subtitle">hi, you. if today feels a little too heavy, come sit here for a while. you don't have to pretend to be okay. this tiny corner was made to remind you that you are loved, appreciated, and never required to be perfect.</p>
+<div class="scribble">for the days you need a little extra love ♡</div>
+<div class="center"><button class="btn" onclick="document.getElementById('heart-menu').scrollIntoView({behavior:'smooth'})">a little love for you ↓</button></div>
+</section>
+
+<section class="card" id="heart-menu">
+<h2 class="section-title">what's on your heart?</h2>
+<p class="section-sub">Pilih yang paling dekat dengan perasaanmu. Nggak perlu menjelaskan apa-apa, ya.</p>
+<div class="grid">
+<button class="mood" data-message="hey, sweetheart. kamu boleh capek. kamu sudah berusaha sejauh ini, bahkan untuk hal-hal kecil yang mungkin nggak dilihat orang lain. hari ini kamu nggak harus jadi kuat terus. istirahat dulu, ya. aku bangga sama kamu, lebih dari yang bisa aku jelaskan. ♡"><span>☁️</span> aku lagi capek</button>
+<button class="mood" data-message="sini, aku peluk jauh dulu. nggak apa-apa kalau hari ini rasanya pengin nangis. kamu nggak harus buru-buru tersenyum supaya semuanya terlihat baik-baik saja. perasaanmu valid, dan kamu pantas ditemani bahkan saat sedang nggak baik-baik saja. 🥺"><span>🥺</span> aku lagi sedih</button>
+<button class="mood" data-message="pelan-pelan, sayang. kamu nggak harus menyelesaikan semuanya malam ini. pilih satu hal kecil yang bisa kamu lakukan, lalu izinkan dirimu berhenti sebentar. satu langkah kecil tetap berarti. aku percaya sama kamu. 🌷"><span>🌧️</span> semuanya terasa berat</button>
+</div>
+<div class="message" id="message" aria-live="polite"></div>
+<div class="center"><button class="btn secondary" id="another">pesan manis lainnya ♡</button> <button class="btn secondary" id="hug">kirim peluk virtual 🤍</button></div>
+</section>
+
+<section class="card">
+<h2 class="section-title">little chapters of us</h2>
+<p class="section-sub">Sedikit cerita tentang dua orang yang mungkin nggak selalu sempurna, tapi tetap ingin saling memilih.</p>
+<div class="story-box">
+<div class="story-count" id="storyCount">chapter 01 / 08</div>
+<div class="story-text" id="storyText">Mungkin awalnya kita cuma dua orang yang kebetulan bertemu. Tapi dari sekian banyak kemungkinan, aku senang semesta mempertemukan aku dengan kamu.</div>
+</div>
+<div class="story-nav"><button class="btn secondary" id="prevStory">← sebelumnya</button><button class="btn" id="nextStory">lanjut baca ♡ →</button></div>
+</section>
+
+<section class="card">
+<h2 class="section-title">little things i adore about you</h2>
+<p class="section-sub">Kalau suatu hari kamu lupa betapa berharganya dirimu, baca ini lagi, ya.</p>
+<div class="reason-grid">
+<div class="reason"><b>♡ your smile</b>Senyummu punya cara sederhana untuk bikin hari yang biasa saja terasa lebih hangat.</div>
+<div class="reason"><b>♡ your little stories</b>Aku suka saat kamu cerita banyak hal, bahkan hal random yang mungkin menurutmu nggak penting.</div>
+<div class="reason"><b>♡ your efforts</b>Aku melihat usahamu. Termasuk usaha kecil yang sering kamu anggap bukan apa-apa.</div>
+<div class="reason"><b>♡ your soft heart</b>Cara kamu peduli, cara kamu mencoba, dan caramu tetap jadi dirimu sendiri.</div>
+<div class="reason"><b>♡ your imperfect days</b>Kamu tetap layak disayang saat berantakan, bingung, diam, atau sedang kehilangan semangat.</div>
+<div class="reason"><b>♡ simply you</b>Bukan karena kamu harus menjadi seseorang yang hebat setiap waktu. Aku suka kamu karena kamu adalah kamu.</div>
+</div>
+</section>
+
+<section class="card">
+<h2 class="section-title">a little letter for you</h2>
+<p class="section-sub">Ada surat kecil yang bisa kamu buka kapan pun kamu butuh diingatkan bahwa kamu disayang.</p>
+<div class="envelope-wrap"><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat">💌</div><div style="font-size:12px;color:#b17f90">tap the envelope to open</div></div>
+<div class="note-paper" id="letter">
+<h3>to my favourite person, ♡</h3>
+Hai, kamu.
+
+Kalau kamu sedang membaca ini, mungkin hari ini bukan hari yang mudah. Mungkin ada banyak hal yang kamu simpan sendiri, ada pikiran yang nggak berhenti berisik, atau ada lelah yang bahkan sulit kamu ceritakan.
+
+Aku cuma mau kamu ingat satu hal: kamu nggak harus selalu baik-baik saja. Kamu boleh istirahat, boleh menangis, boleh mengambil waktu untuk dirimu sendiri. Jangan terlalu keras sama diri sendiri, ya?
+
+Terima kasih sudah bertahan sampai hari ini. Terima kasih sudah menjadi kamu, dengan segala cerita, kekurangan, kelebihan, dan hal-hal kecil yang membuatmu istimewa.
+
+Kalau dunia sedang terasa terlalu ramai, semoga halaman kecil ini bisa jadi tempat untuk bernapas sebentar. Dan kalau kamu lupa, aku akan mengingatkanmu lagi: kamu berharga, kamu pantas bahagia, dan kamu layak mendapatkan cinta yang lembut.
+
+One day at a time, okay? I'm always cheering for you.
+
+with all the love,
+someone who adores you ♡
+</div>
+</section>
+
+<section class="card breath">
+<h2 class="section-title">let's take a tiny pause</h2>
+<p class="section-sub">Tarik napas pelan-pelan. Untuk beberapa detik, biarkan dunia menunggu.</p>
+<div class="breath-circle" id="circle">breathe</div>
+<div id="breathText">Inhale slowly, then exhale gently.</div>
+<div class="center"><button class="btn" id="startBreath">mulai istirahat 20 detik</button></div>
+</section>
+
+<section class="note">
+<div style="font:italic 24px 'Playfair Display',serif;color:#a96e83;margin-bottom:8px">one last thing ♡</div>
+Kamu nggak harus menjadi sempurna untuk dicintai.<br>
+Kamu nggak harus selalu produktif untuk merasa berharga.<br>
+Semoga besok terasa sedikit lebih ringan. I'm rooting for you, always.
+<div class="center"><button class="btn secondary" id="surprise">jangan lupa klik aku 🎀</button></div>
+</section>
+</main>
+<footer class="footer">sending you the softest hug, always <span>♡</span></footer>
+</div>
+<div class="toast" id="toast">a warm hug is on its way ♡</div>
+<script>
+const messages=[
+"you made it through days you once thought would be impossible. please give yourself credit for that. kamu sudah sejauh ini, dan itu berarti banyak. ♡",
+"kamu nggak perlu mendapatkan istirahat dengan menjadi lelah dulu. kamu boleh berhenti sebentar hanya karena kamu manusia.",
+"kalau hari ini yang berhasil kamu lakukan cuma bertahan, itu tetap sesuatu. aku senang kamu masih di sini. take it slowly, okay?",
+"semoga kamu selalu ingat bahwa kamu tetap disayang di hari paling ceria, paling berantakan, paling diam, bahkan saat kamu merasa bukan dirimu sendiri.",
+"prosesmu nggak harus terlihat hebat di mata orang lain. bunga juga nggak mekar dalam satu malam. tumbuh pelan-pelan, ya. 🌷",
+"jangan bandingkan langkahmu dengan perjalanan orang lain. kamu punya waktu, cerita, dan musim mekarmu sendiri.",
+"kalau belum ada yang bilang hari ini: terima kasih sudah berusaha. aku tahu itu nggak selalu mudah, dan aku bangga sama kamu.",
+"you are not too much. kamu bukan beban hanya karena punya perasaan, butuh perhatian, atau sesekali ingin dimengerti.",
+"semoga kamu bertemu banyak hal baik, termasuk versi dirimu yang lebih tenang dan lebih sayang pada dirinya sendiri.",
+"istirahat bukan berarti menyerah. kadang, cara paling berani untuk melanjutkan adalah memberi diri sendiri waktu untuk pulih."
+];
+let last=-1;
+const message=document.getElementById('message');
+function showMessage(t){message.textContent=t;message.classList.remove('show');void message.offsetWidth;message.classList.add('show');message.scrollIntoView({behavior:'smooth',block:'nearest'});}
+document.querySelectorAll('.mood').forEach(btn=>btn.addEventListener('click',()=>showMessage(btn.dataset.message)));
+document.getElementById('another').addEventListener('click',()=>{let n;do{n=Math.floor(Math.random()*messages.length)}while(n===last);last=n;showMessage(messages[n]);});
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2300)}
+document.getElementById('hug').addEventListener('click',()=>{for(let i=0;i<18;i++)floatHeart();showToast('peluk erat dari jauh, khusus buat kamu ♡')});
+document.getElementById('surprise').addEventListener('click',()=>{showMessage('SURPRISE! 🎀 Kalau kamu sampai di sini, jangan lupa minum air, rilekskan bahu, dan kasih dirimu sedikit pujian. Kamu sudah melakukan yang terbaik hari ini. I am sending you a pocket full of love, hugs, and tiny pink hearts! ♡');for(let i=0;i<25;i++)floatHeart();});
+function floatHeart(){const el=document.createElement('div');el.className='floating';el.textContent=['♡','♥','୨୧','✧','🌸'][Math.floor(Math.random()*5)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(16+Math.random()*20)+'px';el.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),8500)}
+setInterval(()=>{if(Math.random()>.35)floatHeart()},1700);
+document.addEventListener('pointerdown',e=>{for(let i=0;i<4;i++){const s=document.createElement('span');s.className='sparkle';s.textContent=['✧','♡','·'][Math.floor(Math.random()*3)];s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';s.style.setProperty('--dx',(Math.random()*90-45)+'px');s.style.setProperty('--dy',(Math.random()*-90-15)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),750)}});
+const stories=[
+"Mungkin awalnya kita cuma dua orang yang kebetulan bertemu. Tapi dari sekian banyak kemungkinan, aku senang semesta mempertemukan aku dengan kamu.",
+"Aku suka bagaimana hal-hal sederhana bisa terasa istimewa saat ada kamu. Percakapan kecil, tawa tanpa alasan, sampai cerita random yang sebenarnya nggak penting-penting amat.",
+"Kalau ditanya bagian mana yang paling aku suka dari perjalanan ini, mungkin jawabannya bukan satu momen besar. Justru kumpulan hal kecil yang diam-diam jadi kenangan favorit.",
+"Aku tahu kita nggak selalu punya hari yang mudah. Ada waktu ketika salah paham, lelah, atau sama-sama butuh ruang. Tapi aku berharap kita selalu mau belajar saling memahami.",
+"Aku nggak mencari kisah yang harus terlihat sempurna. Aku lebih suka kisah yang nyata: ada tawa, ada obrolan panjang, ada maaf, ada usaha, dan ada dua hati yang terus belajar.",
+"Kalau suatu hari jarak atau kesibukan membuat semuanya terasa berbeda, semoga kita tetap ingat alasan kenapa kita saling memilih. Jangan berhenti bercerita, ya.",
+"Aku ingin jadi seseorang yang bisa kamu datangi tanpa harus menyusun kata-kata lebih dulu. Tempat kamu boleh diam, boleh cerita, boleh jadi diri sendiri.",
+"Dan kalau cerita kita masih panjang, aku harap halaman-halaman berikutnya dipenuhi hal sederhana: tumbuh bersama, saling menjaga, dan memilih satu sama lain dengan cara yang baik. ♡"
+];
+let storyIndex=0;const storyText=document.getElementById('storyText'),storyCount=document.getElementById('storyCount');
+function renderStory(){storyText.style.opacity=0;setTimeout(()=>{storyText.textContent=stories[storyIndex];storyCount.textContent=`chapter ${String(storyIndex+1).padStart(2,'0')} / ${String(stories.length).padStart(2,'0')}`;storyText.style.opacity=1;storyText.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],{duration:350});},120)}
+document.getElementById('nextStory').addEventListener('click',()=>{storyIndex=(storyIndex+1)%stories.length;renderStory()});
+document.getElementById('prevStory').addEventListener('click',()=>{storyIndex=(storyIndex-1+stories.length)%stories.length;renderStory()});
+const letter=document.getElementById('letter'),envelope=document.getElementById('envelope');
+function toggleLetter(){letter.classList.toggle('show');envelope.textContent=letter.classList.contains('show')?'💗':'💌';if(letter.classList.contains('show'))letter.scrollIntoView({behavior:'smooth',block:'center'});}
+envelope.addEventListener('click',toggleLetter);envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleLetter()}});
+const circle=document.getElementById('circle'),breathText=document.getElementById('breathText'),start=document.getElementById('startBreath');let running=false;
+start.addEventListener('click',()=>{if(running)return;running=true;start.disabled=true;let step=0;const phases=[['Tarik napas…',true,4],['Hembuskan…',false,6],['Tarik napas…',true,4],['Hembuskan…',false,6]];function next(){if(step>=phases.length){breathText.textContent='kamu hebat. bawa tenang ini bersamamu ♡';circle.textContent='well done';start.textContent='ambil jeda lagi';start.disabled=false;running=false;return}const [label,expand,duration]=phases[step];breathText.textContent=label;circle.textContent=expand?'inhale':'exhale';circle.classList.toggle('expand',expand);setTimeout(()=>{step++;next()},duration*1000)}next()});
+</script>
+</body>
+</html>
